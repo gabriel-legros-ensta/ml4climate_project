@@ -35,3 +35,5 @@ dist/
 data/
 *.csv
 *.parquet
+
+data_europe/
