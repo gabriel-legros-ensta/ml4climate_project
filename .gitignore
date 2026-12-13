@@ -37,3 +37,5 @@ data/
 *.parquet
 
 data_europe/
+
+previously/
