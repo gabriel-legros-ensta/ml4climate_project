@@ -62,6 +62,3 @@ data/
 - MERRA-2 is coarse and biased; the power curve is generic and the hub height is assumed.
 - The CF includes curtailment and an evolving fleet, which a weather-only model cannot know.
 - Some selected hyperparameters lie on the edge of the search grid.
-├── data/                    # input data (not included)
-└── README.md
-```
